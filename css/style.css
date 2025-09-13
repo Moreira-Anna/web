@@ -1,0 +1,40 @@
+header {
+    background-color: #cfadd9;
+    color: rgb(19, 18, 18);
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px blue;
+    text-decoration: underline;
+}
+
+.Titulo {
+    background-color: #9575CD;
+    color: black;
+    padding: 5px;
+    font-family: 'Great Vibes', cursive;
+    text-shadow: 2px 2px 4px blue;
+
+}
+
+a :hover {
+
+    text-decoration: none;
+    color: red;
+
+}
+
+.negrito {
+    font-weight: bold;
+}
+
+img[src$=".jpeg"] {
+    border: 4px solid black;
+    border-radius: 6px;
+    width: 200px;
+    height: auto;
+}
